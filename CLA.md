@@ -59,10 +59,19 @@ You represent that:
   has rights to intellectual property that You create, You have received
   permission to make Contributions on its behalf, or Your employer has
   waived such rights for Your Contributions.
-- Each Contribution is Your original creation.
+- Each Contribution is Your original creation, except for parts that You
+  identify as third-party work as described below.
+- To the best of Your knowledge, Your Contributions do not infringe or
+  misappropriate any copyright, patent, trademark, trade secret or other
+  right of any third party.
 - If a Contribution includes work of a third party, You state this in the
-  submission, give the details of its license and other restrictions you
-  know of, and mark that part clearly.
+  submission, give complete details of its license and of any other
+  restriction You know of (including related patents and trademarks), and
+  mark that part clearly.
+- If any part of a Contribution was produced with the help of an automated
+  or AI tool, You have reviewed it, You have the right to submit it under
+  this Agreement, and to the best of Your knowledge it does not reproduce
+  third-party material under terms that conflict with this Agreement.
 
 ## 5. No other obligations
 
